@@ -6,7 +6,7 @@
     "type": "git",
     "url": "https://github.com/xxww0098/mooring.git"
   },
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "sideEffects": false,
   "type": "module",
   "overrides": {
